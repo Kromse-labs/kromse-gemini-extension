@@ -1,0 +1,15 @@
+{
+  "name": "kromse",
+  "version": "1.0.0",
+  "description": "Live AppSec & CVE/CISA KEV security guardrails for Gemini CLI powered by Kromse Hosted MCP (OAuth 2.1 + Streamable HTTP).",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "kromse": {
+      "httpUrl": "https://api.kromse.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${KROMSE_API_KEY}"
+      },
+      "trust": false
+    }
+  }
+}
